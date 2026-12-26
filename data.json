@@ -99,6 +99,19 @@
       "footer": "",
       "items": [
         {
+          "id": "mvh1fp7rr0hk",
+          "title": "Season 2",
+          "footer": "Episode 2 Coming On 1st January...",
+          "episodes": [
+            {
+              "id": "my4njt38zvq2",
+              "title": "THE GOD OF THE NEW WORLD",
+              "genre": "Episode 1",
+              "link": "https://youtu.be/-F0g-YfPSgk?si=lOhiu5DsHMMX47RZ"
+            }
+          ]
+        },
+        {
           "id": "season-1",
           "title": "Season 1",
           "footer": "Season 1 Complete",
@@ -132,19 +145,6 @@
               "title": "The Core of Destruction",
               "genre": "Episode 5",
               "link": "https://youtu.be/tPJE9atDQdI"
-            }
-          ]
-        },
-        {
-          "id": "mvh1fp7rr0hk",
-          "title": "Season 2",
-          "footer": "Episode 2 Coming On 1st January...",
-          "episodes": [
-            {
-              "id": "my4njt38zvq2",
-              "title": "THE GOD OF THE NEW WORLD",
-              "genre": "Episode 1",
-              "link": "https://youtu.be/-F0g-YfPSgk?si=lOhiu5DsHMMX47RZ"
             }
           ]
         }
