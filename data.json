@@ -139,7 +139,14 @@
           "id": "mvh1fp7rr0hk",
           "title": "Season 2",
           "footer": "Coming On 25th December",
-          "episodes": []
+          "episodes": [
+            {
+              "id": "my4njt38zvq2",
+              "title": "THE GOD OF THE NEW WORLD",
+              "genre": "Episode 1",
+              "link": "https://youtu.be/-F0g-YfPSgk?si=lOhiu5DsHMMX47RZ"
+            }
+          ]
         }
       ]
     },
