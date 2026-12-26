@@ -48,50 +48,6 @@
       ]
     },
     {
-      "id": "gallery",
-      "label": "Gallery",
-      "type": "gallery",
-      "note": "Project Phoenix Team Member:",
-      "footer": "",
-      "items": [
-        {
-          "id": "g1",
-          "title": "Shrikant",
-          "img": "1.png"
-        },
-        {
-          "id": "g2",
-          "title": "Vrinda",
-          "img": "2.png"
-        },
-        {
-          "id": "g4",
-          "title": "Arrow",
-          "img": "4.png"
-        },
-        {
-          "id": "g5",
-          "title": "Mira",
-          "img": "5.png"
-        },
-        {
-          "id": "g3",
-          "title": "Professor Smith",
-          "img": "3.png"
-        },
-        {
-          "id": "g6",
-          "title": "Luciana",
-          "img": "6.png"
-        },
-        {
-          "id": "g7",
-          "title": "Aman",
-          "img": "7.png"
-        }
-      ]
-    },
-    {
       "id": "series",
       "label": "Series",
       "type": "series",
@@ -147,6 +103,50 @@
               "link": "https://youtu.be/tPJE9atDQdI"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "type": "gallery",
+      "note": "Project Phoenix Team Member:",
+      "footer": "",
+      "items": [
+        {
+          "id": "g1",
+          "title": "Shrikant",
+          "img": "1.png"
+        },
+        {
+          "id": "g2",
+          "title": "Vrinda",
+          "img": "2.png"
+        },
+        {
+          "id": "g4",
+          "title": "Arrow",
+          "img": "4.png"
+        },
+        {
+          "id": "g5",
+          "title": "Mira",
+          "img": "5.png"
+        },
+        {
+          "id": "g3",
+          "title": "Professor Smith",
+          "img": "3.png"
+        },
+        {
+          "id": "g6",
+          "title": "Luciana",
+          "img": "6.png"
+        },
+        {
+          "id": "g7",
+          "title": "Aman",
+          "img": "7.png"
         }
       ]
     },
